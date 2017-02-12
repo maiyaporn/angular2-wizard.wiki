@@ -79,7 +79,3 @@ Once your library is imported, you can use form-wizard and wizard-step component
   </wizard-step>
 </form-wizard>
 ```
-
-## License
-
-MIT © [Maiyaporn Phanich](mailto:p.maiyaporn@gmail.com)
